@@ -1,15 +1,16 @@
 /* ##########################################################
-   birming core · v1.0 · 15 December 2026
+   birming core · v1.0.1 · 15 December 2026
    The part all my playground sites share: fonts, tokens and
    the base. Each site adds its own header, footer and pages.
    The blog keeps its own copy, so it never depends on this.
 
    Load it first, before the site's own CSS:
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/robertbirming/birming-core@1.0/birming-core.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/robertbirming/birming-core@1/birming-core.css">
 
    The base rules sit in :where(), so they weigh nothing and
-   any rule on a site wins without !important. Bump the
-   version in the link when I change something here.
+   any rule on a site wins without !important. To update the
+   sites: edit here, then make a new release (v1.0.2, v1.1.0…).
+   @1 always serves the newest 1.x.
    ########################################################## */
 
 /* ==========================================================
